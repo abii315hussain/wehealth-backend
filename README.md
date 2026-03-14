@@ -17,7 +17,7 @@ cd frontend
 npm install
 2. Database Setup (MongoDB)
 
-Create a .env file inside the backend folder.
+inside a .env file inside the backend folder.
 
 Example:
 
